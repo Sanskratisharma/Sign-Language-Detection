@@ -1,0 +1,19 @@
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+Image/
+MP_Data/
+
+# Training logs
+Logs/
+
+# Model files (add later if needed)
+model.h5
+model.keras
+
+# Mac system files
+.DS_Store
