@@ -1,19 +1,27 @@
 # ISL Sign Language Detection
 
-A computer vision-based project for recognizing Indian Sign Language (ISL) alphabet gestures (A–Z) using hand landmark detection and deep learning.
+A computer vision-based project for recognizing Indian Sign Language (ISL) alphabet gestures using hand landmark detection and deep learning.
 
 ## Overview
 
-This project uses a webcam to capture hand gestures, extracts hand landmarks using MediaPipe, and classifies them using a Dense Neural Network to recognize ISL alphabets.
+This project captures hand gestures through a webcam, extracts hand landmarks using MediaPipe, and classifies them using a Dense Neural Network to predict ISL alphabet gestures in real time.
+
+## Screenshots
+
+### Hand Detection
+![Hand Detection](screenshots/hand-detection.png)
+
+### Alphabet Prediction
+![Alphabet Prediction](screenshots/alphabet-prediction.png)
 
 ## Tech Stack
 
-- **Python** – Core programming
+- **Python** – Core programming language
 - **OpenCV** – Image processing and webcam access
 - **MediaPipe** – Hand landmark detection
 - **NumPy** – Numerical computations
 - **TensorFlow & Keras** – Deep learning model
-- **Scikit-learn** – Data preprocessing and splitting
+- **Scikit-learn** – Data preprocessing and dataset splitting
 
 ## Workflow
 
@@ -22,42 +30,51 @@ This project uses a webcam to capture hand gestures, extracts hand landmarks usi
 ## Project Structure
 
 ```text
-SignDetection/
+Sign-Language-Detection/
+│
+├── screenshots/
+│   ├── hand-detection.png
+│   └── alphabet-prediction.png
+│
+├── Image/
+├── MP_Data/
+│
+├── app.py
 ├── collectData.py
 ├── data.py
 ├── function.py
 ├── trainmodel.py
-├── app.py
-├── Image/
-├── MP_Data/
+│
 ├── model.json
 ├── model.h5
+├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
 ## Getting Started
 
-**1. Clone the repository**
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Sanskratisharma/Sign-Language-Detection.git
 cd Sign-Language-Detection
 ```
 
-**2. Create and activate a virtual environment**
+### 2. Create and activate a virtual environment
 
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
-**3. Install dependencies**
+### 3. Install dependencies
 
 ```bash
-pip install opencv-python mediapipe numpy tensorflow scikit-learn
+pip install -r requirements.txt
 ```
 
-**4. Run the application**
+### 4. Run the application
 
 ```bash
 python app.py
@@ -65,10 +82,10 @@ python app.py
 
 ## Current Status
 
-The project is under development, with a focus on recognizing all 26 ISL alphabets and improving real-time prediction accuracy and stability.
+The project is currently under development and being tested with selected ISL alphabet gestures. Further improvements focus on expanding alphabet recognition and enhancing real-time prediction accuracy and stability.
 
 ## Author
 
 **Sanskrati Sharma**
 
-[GitHub](https://github.com/Sanskratisharma)
+[GitHub Profile](https://github.com/Sanskratisharma)
